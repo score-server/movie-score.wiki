@@ -1,5 +1,3 @@
-<h1>Installation</h1>
-<div>
     <h3>Required</h3>
     <ul>
         <li>MySql Server</li>
