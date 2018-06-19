@@ -34,4 +34,3 @@ server.port=[port]
             <pre>java -jar target/movie-db-api-0.0.1.jar</pre>
         </li>
     </ol>
-</div>
