@@ -1,36 +1,31 @@
-    <h3>Required</h3>
-    <ul>
-        <li>MySql Server</li>
-        <li>Java JDK 8+</li>
-        <li>Maven</li>
-    </ul>
-</div>
-<br>
-<div>
-    <ol>
-        <li>
-            Clone Repo:
-            <pre>git clone https://github.com/Wetwer/movie-db-api.git</pre>
-        </li>
-        <li>
-            Edit File src/main/resources/application.properties
-            <pre>spring.jpa.hibernate.ddl-auto=update
-spring.datasource.url=jdbc:mysql://[mysql_url]/moviesdb (default)
-spring.datasource.username=root
-spring.datasource.password=[root_psw]
-server.port=[port]
+<h1>Installation</h1>
+
+Required for installation:
+    <li>MySql Server</li>
+    <li>Java JDK 8+</li>
+
+
+<pre>$ git clone https://github.com/Wetwer/movie-db-api</pre>
+<pre>$ cd movie-db-api</pre>
+
+For Windows:
+<pre>$ install.cmd</pre>
+
+For Linux:
+<pre>$ ./install.sh</pre>
+
+<hr>
+
+<p>Example Configuration</p>
+<pre>
+MySql Server:localhost:3306
+Database User (Should be root):root
+Database Password:1234
+Application port (fx: 8080):8080
 </pre>
-        </li>
-        <li>
-            Create Database moviesdb
-            <pre>create database moviesdb</pre>
-        </li>
-        <li>
-            Build Project with Maven
-            <pre>mvn clean install -DskipTests</pre>
-        </li>
-        <li>
-            Run
-            <pre>java -jar target/movie-db-api-0.0.1.jar</pre>
-        </li>
-    </ol>
+
+<p>Server should start after at least 30 Seconds, if configured correctly:</p>
+<pre>
+    2018-08-08 14:23:47.678  INFO 8176 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer : Tomcat started on port(s): 8080 (http) with context path ''
+    2018-08-08 14:23:47.684  INFO 8176 --- [main] ch.felix.moviedbapi.MovieDb             : Started MovieDb in 8.81 seconds (JVM running for 9.38)
+</pre>
