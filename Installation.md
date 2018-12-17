@@ -2,7 +2,7 @@
 
 Required for installation:
     <li>MySql Server</li>
-    <li>Java JDK 8+</li>
+    <li>Java JDK 11</li>
 
 
 <pre>$ git clone https://github.com/Wetwer/movie-db-api</pre>
